@@ -36,9 +36,10 @@ for lane in priority deadline ownership; do
 done
 ```
 
-### Observed live run
+### Observed live follow-up
 
-Three local Qwen2.5-Coder 3B sessions each received the shared contract
+The chapter's main run used three Codex subagents in separate worktrees.
+In a later follow-up, three local Qwen2.5-Coder 3B sessions each received the shared contract
 and their own assignment. Each worker's edit and focused test ran in a
 Node 22 Docker container. The worktree was mounted read-only with its
 assigned formatter mounted writable. Preflight confirmed that the

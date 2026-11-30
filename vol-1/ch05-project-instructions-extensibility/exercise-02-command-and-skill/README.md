@@ -48,6 +48,6 @@ tests must fail. If only one does, the tests don't pin the constraint.
 `solution/relay/` mirrors `relay/`: the spec and plan, `slaTable()` in
 `packages/core/src/triage.ts` (read from the existing `SLA` table), its
 tests in `sla.test.ts`, the route in `apps/api/src/app.ts`, its test in
-`app.sla.test.ts`, and a README section. In the original verification run, the
-gate passes (200 core, 56 API and 35 script tests), `spec:check` lists
+`app.sla.test.ts`, and a README section. At tag `v1-ch05`, the
+gate passes (201 core, 56 API and 37 script tests), `spec:check` lists
 AC-1 to AC-3 as `ok`, and the smoke output is the one above.
