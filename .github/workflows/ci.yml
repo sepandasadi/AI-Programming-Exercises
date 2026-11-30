@@ -41,3 +41,13 @@ jobs:
             pnpm --silent spec:check "$spec" || status=1
           done
           exit $status
+
+  vol-1-labs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - name: Offline lab checks against the reference solutions
+        run: vol-1/check-labs.sh

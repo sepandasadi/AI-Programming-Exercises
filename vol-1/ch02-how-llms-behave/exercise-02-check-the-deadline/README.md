@@ -26,7 +26,7 @@ plus three and a half hours is 12:30 UTC on November 30. Relay returns
 `2026-11-30T12:30:00.000Z`.
 
 Run 1 is fenced Markdown. Its inner object also uses `high` and the
-wrong date. Run 13 is parseable and says `P1`, but its date is wrong and
+wrong date. Run 13 is parseable and says `P1`, but its time is wrong (14:00, not 12:30) and
 lacks milliseconds. Its explanation says the next opening is Friday.
 Review explanations even when the requested values match. An exact match
 requires a nonempty explanation. You still need to check its claims.

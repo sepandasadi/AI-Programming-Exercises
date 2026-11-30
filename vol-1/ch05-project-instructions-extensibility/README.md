@@ -1,8 +1,8 @@
 # Vol. 1, Ch. 5: Project Instructions & Extensibility
 
 Exercises for instruction files, commands, skills, hooks, MCP and
-sub-agents. Use Node.js 22.18 or newer and start each exercise from the
-checkout that contains this guide. Save its commit ID as your baseline.
+sub-agents. Use Node.js 22.18 or newer and start each exercise from tag
+`v1-ch05` (`git switch --detach v1-ch05`). Save its commit ID as your baseline.
 This checkout includes the agent config built in the chapter: layered `AGENTS.md` files, skills in
 `relay/.agents/skills/` (linked from `relay/.claude/skills`), hooks in
 `relay/scripts/hooks/`, GitHub's MCP server in `relay/.mcp.json` and
